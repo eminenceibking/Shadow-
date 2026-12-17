@@ -1,0 +1,22 @@
+# Local dependencies and build output
+node_modules/
+.yarn/
+.git/
+.github/
+
+# Runtime credentials and session data
+.env*
+config.env
+config.json
+credentials.json
+token.json
+*.db
+*-lock.json
+
+# User-installed code and transient files
+eplugins/
+.cache/
+tmp/
+temp/
+downloads/
+*.log
