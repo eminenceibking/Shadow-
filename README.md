@@ -1,4 +1,4 @@
-# WhatsApp MD User Bot (Levanter)
+# ShaDow MD — WhatsApp User Bot
 
 A powerful, feature-rich WhatsApp bot with multi-session support, plugin
 system, group moderation, media tools, and an optional **API** for
@@ -218,7 +218,7 @@ message** (its own and other bots' messages are skipped):
 
 ### 1️⃣ Koyeb
 
-[Deploy Now](https://levanter.site/) to set up on Koyeb.
+[ShaDow MD repository](https://github.com/eminenceibking/Shadow-) to set up on Koyeb.
 
 ### 2️⃣ Render
 
@@ -258,8 +258,8 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
 4. **Clone & install:**
 
    ```sh
-   git clone https://github.com/lyfe00011/levanter botName
-   cd botName
+   git clone https://github.com/eminenceibking/Shadow-.git ShaDow-MD
+   cd ShaDow-MD
    yarn install
    ```
 
@@ -268,7 +268,7 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
    ```sh
    SESSION_ID=your_session_id_here
    PREFIX=.
-   STICKER_PACKNAME=LyFE
+   STICKER_PACKNAME=ShaDow MD
    ALWAYS_ONLINE=false
    RMBG_KEY=null
    LANGUAG=en
@@ -283,7 +283,7 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
    VPS=true
    AUTO_STATUS_VIEW=true
    SEND_READ=true
-   AJOIN=true
+   AJOIN=false
    DISABLE_START_MESSAGE=false
    PERSONAL_MESSAGE=null
 
