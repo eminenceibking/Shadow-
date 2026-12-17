@@ -124,6 +124,11 @@
       "description": "Disable start Message",
       "required": false,
       "value": "false"
+    },
+    "AUTO_UPDATE": {
+      "description": "Allow automatic source updates. Keep false to use the ShaDow MD version you deploy.",
+      "required": false,
+      "value": "false"
     }
   },
   "addons": [
