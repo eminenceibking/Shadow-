@@ -1,7 +1,9 @@
 {
-  "name": "Levanter",
+  "name": "ShaDow MD",
   "description": "",
-  "keywords": ["noedjs"],
+  "keywords": [
+    "noedjs"
+  ],
   "success_url": "/",
   "stack": "container",
   "env": {
@@ -33,7 +35,7 @@
     "STICKER_PACKNAME": {
       "description": "sticker pack info",
       "required": false,
-      "value": "❤️,LyFE"
+      "value": "❤️,ShaDow MD"
     },
     "HEROKU_APP_NAME": {
       "description": "Heroku app name, same as above entered.",
@@ -111,7 +113,7 @@
     "AJOIN": {
       "description": "Accept Group join request(Group privacy)",
       "required": false,
-      "value": "true"
+      "value": "false"
     },
     "PERSONAL_MESSAGE": {
       "description": "Send a Welcome message on personal chat",
