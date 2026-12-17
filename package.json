@@ -1,14 +1,13 @@
 {
-  "name": "levanter",
+  "name": "shadow-md",
   "version": "6.2.7",
-  "description": "Levanter — a powerful multi-session WhatsApp bot built on Baileys, with a plugin system, group moderation, media tools, and an API for sending and receiving messages via webhooks.",
+  "description": "ShaDow MD — an independent multi-session WhatsApp bot built on Baileys, with plugins, group moderation, media tools, and an optional messaging API.",
   "keywords": [
     "whatsapp",
     "whatsapp-bot",
     "whatsapp-api",
     "whatsapp-automation",
     "baileys",
-    "levanter",
     "wa-bot",
     "chatbot",
     "bot",
@@ -24,12 +23,12 @@
   ],
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start . --attach --name levanter",
-    "docker": "pm2-runtime start . --name levanter",
-    "stop": "pm2 stop levanter",
+    "start": "pm2 start . --attach --name shadow-md",
+    "docker": "pm2-runtime start . --name shadow-md",
+    "stop": "pm2 stop shadow-md",
     "postinstall": "node -e \"try { require('sharp') } catch (e) { process.exit(1); }\" || yarn add --ignore-engines sharp@0.34.5"
   },
-  "author": "",
+  "author": "IBKing",
   "license": "MIT",
   "dependencies": {
     "audio-decode": "^2.2.2",
