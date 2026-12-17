@@ -1,7 +1,7 @@
 {
   "name": "ShaDow MD",
-  "description": "",
-  "keywords": ["noedjs"],
+  "description": "ShaDow MD WhatsApp multi-session bot",
+  "keywords": ["nodejs", "whatsapp", "bot"],
   "success_url": "/",
   "stack": "container",
   "env": {
