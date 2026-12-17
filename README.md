@@ -1,8 +1,6 @@
 # ShaDow MD — WhatsApp User Bot
 
-A powerful, feature-rich WhatsApp bot with multi-session support, plugin
-system, group moderation, media tools, and an optional **API** for
-sending and receiving messages programmatically.
+ShaDow MD is an independently maintained fork of [Levanter](https://github.com/lyfe00011/levanter). It retains the multi-session, plugin, group moderation, media tools, and optional messaging API capabilities while being developed under the ShaDow MD identity.
 
 ## Features
 
@@ -222,7 +220,7 @@ message** (its own and other bots' messages are skipped):
 
 ### 2️⃣ Render
 
-[Deploy Now](https://levanter.site/) to set up on Render.
+[ShaDow MD repository](https://github.com/eminenceibking/Shadow-) to set up on Render.
 
 ### 3️⃣ VPS or PC (Ubuntu)
 
@@ -275,15 +273,16 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
    BOT_LANG=en
    WARN_LIMIT=3
    FORCE_LOGOUT=false
-   BRAINSHOP=159501,6pq8dPiYt7PdqHz3
+   BRAINSHOP=your_id,your_api_key
    MAX_UPLOAD=200
    REJECT_CALL=false
    SUDO=989876543210
    TZ=Asia/Kolkata
    VPS=true
-   AUTO_STATUS_VIEW=true
-   SEND_READ=true
+   AUTO_STATUS_VIEW=false
+   SEND_READ=false
    AJOIN=false
+   AUTO_UPDATE=false
    DISABLE_START_MESSAGE=false
    PERSONAL_MESSAGE=null
 
@@ -298,14 +297,15 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
 6. **Run with PM2:**
 
    ```sh
-   pm2 start . --name botName --attach --time   # start
-   pm2 stop botName                              # stop
+   pm2 start . --name shadow-md --attach --time   # start
+   pm2 stop shadow-md                              # stop
    ```
 
 ---
 
 ## Credits
 
+- **[@lyfe00011](https://github.com/lyfe00011)** – original Levanter project and upstream implementation; ShaDow MD is a fork and retains upstream attribution.
 - **[Yusuf Usta](https://github.com/Quiec)** – creator of [WhatsAsena](https://github.com/yusufusta/WhatsAsena).
 - **[@adiwajshing](https://github.com/adiwajshing)** – developer of [Baileys](https://github.com/adiwajshing/Baileys).
 
@@ -313,5 +313,5 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
 
 ## 🛠 Need Help?
 
-- [Bot Environment Variables](https://levanter.site/)
-- [Frequently Asked Questions](https://levanter.site/)
+- [Bot Environment Variables](https://github.com/eminenceibking/Shadow-)
+- [Frequently Asked Questions](https://github.com/eminenceibking/Shadow-)
